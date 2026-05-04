@@ -119,8 +119,8 @@ Built a LangGraph-based AI Customer Support Agent with intent classification and
 
 ## 👨‍💻 Author
 
-Your Name
-GitHub: https://github.com/your-username
+Dheeraj Rawat
+Github: https://github.com/dheerajrawat7
 
 ---
 
